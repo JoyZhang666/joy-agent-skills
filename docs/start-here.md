@@ -13,8 +13,8 @@
 | 01 | [微信公众号写作助手](../kb-to-wechat-article/README.md) | 一个主题或一份资料。先写草稿，知识库和公众号连接都可跳过 |
 | 02 | [横纵研究与商业尽调](../hv-analysis-joy/README.md) | 研究对象、想做的决定，以及能读资料和检索信息的 AI 助手 |
 | 03 | [Get 会议行动](../getnote-meeting-actions/README.md) | 有权读取的会议原文，在 Get 官方命令行工具中登录授权 |
-| 04 | [YouTube 转写全文稿](../youtube-transcript/README.md) | 有权处理的视频链接和本地保存位置，优先试已有字幕 |
-| 05 | [全书精读工作流](../full-book-deep-reading-workflow/README.md) | 一本有权使用的书，指定先读哪一章 |
+| 04 | [全书精读工作流](../full-book-deep-reading-workflow/README.md) | 一本有权使用的书，指定先读哪一章 |
+| 05 | [YouTube 转写全文稿](../youtube-transcript/README.md) | 有权处理的视频链接和本地保存位置，优先试已有字幕 |
 | 06 | [GetNote 知识库整理](../getnote-knowledge-manager/README.md) | 目标知识库、分类规则和 Get API 授权 |
 | 07 | [适合手机阅读的 PDF 生成器](../mobile-pdf-report/README.md) | 一小段 Markdown 或 HTML 和电脑上的渲染环境。真实隔离渲染尚未验收 |
 | 08 | [项目文件管理](../project-file-management/README.md) | 单独的测试文件夹，或明确授权整理的项目目录 |
@@ -64,8 +64,8 @@ API 是软件调用服务的入口，API Key 是访问凭据。**先看你选的
 1. **公众号写作** 核对标题、提纲、草稿和资料来源，先不用送草稿箱。
 2. **横纵研究** 对照[虚构供应商简报](../hv-analysis-joy/examples/synthetic-supplier/decision-brief.md)，看事实、推断和待核验事项是否分开。
 3. **会议行动** 每项待办都能回到原文。原文没说的负责人和时间应保留“待确认”。
-4. **视频全文稿** 打开 `.md` 文件，对照开头、结尾和中间几处，留意中断或待复核标记。
-5. **全书精读** 选一章，检查笔记能否找到原文，下次能否接着读。
+4. **全书精读** 选一章，检查笔记能否找到原文，下次能否接着读。
+5. **视频全文稿** 打开 `.md` 文件，对照开头、结尾和中间几处，留意中断或待复核标记。
 6. **知识库整理** 先看分类建议，逐条核对目标知识库，确认后再归档。
 7. **手机 PDF** 用短文核对中文、分页和手机阅读效果。生成文件不能证明隔离渲染已通过验收。
 8. **项目文件管理** 从测试文件夹生成索引，逐项点开，核对能否找到原文件。

@@ -26,8 +26,8 @@
 | 01 | 写一篇公众号文章 | ★ [微信公众号写作助手](kb-to-wechat-article/README.md) | 标题、提纲、文章草稿与待核对事项 |
 | 02 | 研究公司、产品或人物 | ★ [横纵研究与商业尽调](hv-analysis-joy/README.md) | 分析报告、一页决策简报与证据清单 |
 | 03 | 推进会议中的待办 | ★ [Get 会议行动](getnote-meeting-actions/README.md) | 有原文依据的待办清单及授权执行结果 |
-| 04 | 把视频整理成文字 | [YouTube 转写全文稿](youtube-transcript/README.md) | 按原顺序整理的全文稿草稿与待核对标记 |
-| 05 | 读懂一本书，深入讨论 | ★ [全书精读工作流](full-book-deep-reading-workflow/README.md) | 逐章笔记、阅读进度、综述与讨论问题 |
+| 04 | 读懂一本书，深入讨论 | ★ [全书精读工作流](full-book-deep-reading-workflow/README.md) | 逐章笔记、阅读进度、综述与讨论问题 |
+| 05 | 把视频整理成文字 | [YouTube 转写全文稿](youtube-transcript/README.md) | 按原顺序整理的全文稿草稿与待核对标记 |
 | 06 | 整理 Get 知识库 | [GetNote 知识库整理](getnote-knowledge-manager/README.md) | 分类建议与获授权归档后的核验记录 |
 | 07 | 制作手机阅读文档 | [适合手机阅读的 PDF 生成器](mobile-pdf-report/README.md) | 窄幅 PDF，使用前请先看验证限制 |
 | 08 | 整理项目文件与交接 | [项目文件管理](project-file-management/README.md) | 工作区索引、项目登记与交接记录 |
