@@ -8,9 +8,9 @@
 
 | 核心交付 | 你可以怎么用 |
 |---|---|
-| [逐章精读笔记](templates/chapter-note.md) | 梳理关键情节或主张，对照原文区分事实与 AI 的解读，留下值得追问的问题。 |
-| [阅读进度与索引](templates/reading-progress-report.md) | 查看已读章节和对应笔记，下次从标记的位置继续读。 |
-| [所读范围的综述](templates/full-book-synthesis.md) | 串起人物变化或作者的论证过程，找出支持你看法的证据和可能的反例。 |
+| [逐章笔记](templates/chapter-note.md) | 对照原文，区分事实与 AI 的解读，记下值得追问的问题。 |
+| [进度与索引](templates/reading-progress-report.md) | 找到已读章节和对应笔记，下次从标记处接着读。 |
+| [阅读综述](templates/full-book-synthesis.md) | 串起各章的情节或论点，找出关键证据和可能的反例。 |
 
 AI 按你指定的范围逐章、逐节阅读。只读了两章，综述就只涵盖这两章。**逐章核对原文和笔记，确认读完整本书后，才写全书综述。**
 
