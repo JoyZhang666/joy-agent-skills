@@ -6,7 +6,7 @@
 
 [按任务选工具](#按任务选工具) · [看精选作品](#精选作品) · [第一次使用](#第一次使用) · [近期更新](#近期更新) · [认识 Joy](https://github.com/JoyZhang666)
 
-这里有 **13 个 Skill**，帮助你写文章、做研究、整理会议、阅读资料和管理日常工作。Skill 是交给 AI 助手阅读和执行的工作说明，有些附带脚本和模板；先选一个任务，再按对应指南准备。
+这里有 **13 个 Skill**，帮助你写文章、做研究、整理会议、阅读资料和跟进客户。每个 Skill 都是一份给 AI 助手的工作说明，有些还附有脚本和模板。
 
 <a name="按场景找工具"></a>
 <a name="会议与执行"></a>
@@ -20,31 +20,33 @@
 
 ## 按任务选工具
 
-**找到你想做的事，点击作品名称即可进入使用说明。** ★ 为本页精选，非使用量或成熟度排名。
+**点击作品名称查看用法。** 想先了解要准备什么？按相同序号查看[新手指南](docs/start-here.md)。★ 表示本页精选。
 
 | 序号 | 我想做什么 | 选择哪个 Skill | 最后拿到什么 |
 |:---:|---|---|---|
 | 01 | 写一篇公众号文章 | ★ [微信公众号写作助手](kb-to-wechat-article/README.md) | 标题、提纲、文章草稿与待核对事项 |
 | 02 | 研究公司、产品或人物 | ★ [横纵研究与商业尽调](hv-analysis-joy/README.md) | 分析报告、一页决策简报与证据清单 |
-| 03 | 推进会议中的待办 | ★ [Get 会议行动](getnote-meeting-actions/README.md) | 有原文依据的行动清单与获授权执行后的成果 |
-| 04 | 把视频整理成文字 | [YouTube 转写全文稿](youtube-transcript/README.md) | 按来源顺序保存的全文稿草稿与待核对标识 |
+| 03 | 推进会议中的待办 | ★ [Get 会议行动](getnote-meeting-actions/README.md) | 有原文依据的待办清单及授权执行结果 |
+| 04 | 把视频整理成文字 | [YouTube 转写全文稿](youtube-transcript/README.md) | 按原顺序整理的全文稿草稿与待核对标记 |
 | 05 | 认真读完一本书 | [全书精读工作流](full-book-deep-reading-workflow/README.md) | 逐章笔记、阅读进度与范围明确的综述 |
 | 06 | 整理 Get 知识库 | [GetNote 知识库整理](getnote-knowledge-manager/README.md) | 分类建议与获授权归档后的核验记录 |
-| 07 | 制作手机阅读文档 | [适合手机阅读的 PDF 生成器](mobile-pdf-report/README.md) | 窄幅 PDF；使用前先看验证限制 |
+| 07 | 制作手机阅读文档 | [适合手机阅读的 PDF 生成器](mobile-pdf-report/README.md) | 窄幅 PDF，使用前请先看验证限制 |
 | 08 | 整理项目文件与交接 | [项目文件管理](project-file-management/README.md) | 工作区索引、项目登记与交接记录 |
 | 09 | 记录课程消耗与余额 | [课程课时台账](class-hours-ledger/README.md) | 本地课时流水、余额与一致性备份 |
 | 10 | 安装、维护代理工具 | [mihomo 安装与运维](mihomo-vpn-install/README.md) | 配置、检查、排障与回滚指引 |
-| 11 | 用 VPS 配置客户端连接 | [Crossborder Tunnel Kit](crossborder-tunnel-kit/README.md) | Mihomo YAML；可选国内分流、CDN、私密订阅与入口维护 |
-| 12 | 批量整理文件与文件夹名称 | [批量命名整理](batch-name-curation/README.md) | 完整改名清单、获批执行后的核验结果与回滚入口 |
-| 13 | 让多个 Agent 共同跟进客户与商机 | [多 Agent CRM](multi-agent-crm/) | 可查询的客户、商机与待办记录，每次更新都能追溯到经办 Agent 和来源 |
+| 11 | 用 VPS 配置客户端连接 | [Crossborder Tunnel Kit](crossborder-tunnel-kit/README.md) | Mihomo 客户端 YAML 配置和导入指南 |
+| 12 | 批量整理文件和文件夹名 | [批量命名整理](batch-name-curation/README.md) | 改名清单、授权执行后的核验与回滚指引 |
+| 13 | 协作跟进客户与商机 | [多 Agent CRM](multi-agent-crm/README.md) | 客户台账、商机进度和可追溯的跟进记录 |
 
 <a name="技术工具"></a>
 
-**选用提示：** Get 相关工具需要对应账号授权；两项网络工具需要 Linux 与网络基础，Tunnel Kit 需要自有 VPS，自有域名可选、默认无需填写。手机 PDF 工具的真实隔离渲染尚未验收。各作品的依赖、验证范围与限制以其使用说明为准。
+**选用提示**
 
-**批量命名整理：** 需要 Windows 和 Python 3.10+，无需 API；先核对完整改名清单，再批准执行。[新手安装 →](batch-name-curation/README.md#新手安装)
-
-**多 Agent CRM 无需租云服务器。** 同一台电脑上的 Agent 可以共用一个本地 SQLite 库，离线查询和更新。若分布在多台电脑，可选一台常开的电脑统一接收写入，其他设备通过已配置的身份验证连接调用它。也支持将数据存入飞书多维表格，这时需要联网。[安装与部署说明](multi-agent-crm/README.md)
+- **03、06 · Get 工具** 需要相应账号授权。[两种授权怎么选](docs/start-here.md#4-如需-api按对应指南配置)
+- **07 · 手机 PDF** 真实隔离渲染尚未验收，请先查看[验证范围](mobile-pdf-report/README.md)。
+- **10、11 · 网络工具** 都需要 Linux 和网络基础。已有节点或订阅，选 10。有权管理一台 VPS，想生成客户端配置，选 11，默认无需自有域名。
+- **12 · 批量命名整理** 需要 Windows 和 Python 3.10+，无需 API。先看清单，批准后再改名。[新手安装](batch-name-curation/README.md#新手安装)
+- **13 · 多 Agent CRM** 一台装有 Python 3.10+（含 SQLite）的电脑就能离线试用，无需飞书或云服务器。[用虚构客户试一遍](multi-agent-crm/README.md#第一次使用在本机登记一条虚构客户记录) · [了解跨电脑协作和飞书配置](multi-agent-crm/README.md#环境与依赖)
 
 <a name="更多精选作品"></a>
 
@@ -118,16 +120,13 @@ Joy 改编版，基于 KKKKhazix 的横纵分析方法；真实研究仍需核�
 
 ## 近期更新
 
-- **2026-11-15｜Crossborder Tunnel Kit v0.5.1：**修复 Google Play API 与下载 CDN 的路由和 DNS 分流冲突，保留国内域名直连，并增加自动入口更新回归。[更新说明](crossborder-tunnel-kit/CHANGELOG.md)
-
-- **2026-11-14｜Crossborder Tunnel Kit v0.5.0：**新增可选国内直连、DNS/UDP分流与巡检性能诊断，整理订阅更新及现场排错经验；默认无需自有域名。[更新说明](crossborder-tunnel-kit/CHANGELOG.md)
-
-
-- **2026-11-07 · Crossborder Tunnel Kit v0.4.0：** 默认无需自有域名，新增证书指纹校验路线，以及可选 CDN 双入口、私密订阅和入口维护。[开始使用](crossborder-tunnel-kit/README.md)
-
-- **2026-10-26 · 批量命名整理 v1.1.0：** 新增文件与目录命名整理，先审批清单再执行，提供完整性核验与回滚。[开始使用](batch-name-curation/README.md#新手安装)
-- **2026-10-19 · 横纵研究 v1.0.2：** 统一公开名称为 `hv-analysis-joy`。[查看说明](hv-analysis-joy/README.md#从旧版升级)
-- **2026-10-08 · 公众号写作 v4.16.0：** 增加手机版 Word 副本与 PDF 页图可读性检查。[查看变化](kb-to-wechat-article/CHANGELOG.md)
+- **2026-11-22 · 多 Agent CRM v0.1.0-rc1** 首个候选版支持多个 AI 助手共用客户台账，可追溯每次修改的经办助手和资料来源。[本机试用](multi-agent-crm/README.md#第一次使用在本机登记一条虚构客户记录)
+- **2026-11-15 · Crossborder Tunnel Kit v0.5.1** 修复 Google Play API 与下载 CDN 的路由和 DNS 分流冲突，保留国内域名直连，增加自动入口更新回归测试。[更新说明](crossborder-tunnel-kit/CHANGELOG.md)
+- **2026-11-14 · Crossborder Tunnel Kit v0.5.0** 新增可选国内直连、DNS/UDP 分流与巡检性能诊断，补充订阅更新和排错经验。[更新说明](crossborder-tunnel-kit/CHANGELOG.md)
+- **2026-11-07 · Crossborder Tunnel Kit v0.4.0** 默认无需自有域名，新增证书指纹校验路线，以及可选 CDN 双入口、私密订阅和入口维护。[开始使用](crossborder-tunnel-kit/README.md)
+- **2026-10-26 · 批量命名整理 v1.1.0** 新增文件与目录命名整理，先审批清单再执行，提供完整性核验与回滚。[开始使用](batch-name-curation/README.md#新手安装)
+- **2026-10-19 · 横纵研究 v1.0.2** 统一公开名称为 `hv-analysis-joy`。[查看说明](hv-analysis-joy/README.md#从旧版升级)
+- **2026-10-08 · 公众号写作 v4.16.0** 增加手机版 Word 副本与 PDF 页图可读性检查。[查看变化](kb-to-wechat-article/CHANGELOG.md)
 
 ## 实践手记
 

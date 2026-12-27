@@ -26,13 +26,13 @@
 
 ## 准备与开始使用
 
-1. **VPS 与授权：**自有或获授权的 Linux VPS，已验证的 SSH 主机身份、root/sudo 权限和云控制台恢复入口。核对系统、架构、网络和端口占用。Hysteria2 需要 UDP 可达，CDN 需提供商回源 TCP 443。
-2. **客户端：**确认实际设备、软件和内核版本；Clash Verge Rev、Clash Meta for Android 等需支持所选协议。YAML 不是所有 VPN 软件通用格式。
-3. **私有配置：**Agent 在私密目录生成认证与证书材料，准备[私有参数](references/inputs.md)，执行原生检查。默认无域名使用 `client-hy2-pinned.template.json`；域名直连沿用旧模板，CDN 使用 `cdn.py`。
-4. **部署与导入：**按[部署说明](references/deployment.md)应用已获授权的服务器变更；客户端“配置/Profiles”导入并启用 YAML。Hysteria2 选择 `SELECT → HY2`；CDN 选择 `SILICON` 组中的 A/B 节点，详见[导入指南](references/client-import.md)。
-5. **验收与恢复：**实际请求、出口和目标应用通过才算交付。按用户需要启用系统代理/TUN；保留旧配置与[恢复步骤](references/rollback.md)。节点出现延迟数值不等于视频成功。
+1. **VPS 与授权：** 自有或获授权的 Linux VPS，已验证的 SSH 主机身份、root/sudo 权限和云控制台恢复入口。核对系统、架构、网络和端口占用。Hysteria2 需要 UDP 可达，CDN 需提供商回源 TCP 443。
+2. **客户端：** 确认实际设备、软件和内核版本；Clash Verge Rev、Clash Meta for Android 等需支持所选协议。YAML 不是所有 VPN 软件通用格式。
+3. **私有配置：** Agent 在私密目录生成认证与证书材料，准备[私有参数](references/inputs.md)，执行原生检查。默认无域名使用 `client-hy2-pinned.template.json`；域名直连沿用旧模板，CDN 使用 `cdn.py`。
+4. **部署与导入：** 按[部署说明](references/deployment.md)应用已获授权的服务器变更；客户端“配置/Profiles”导入并启用 YAML。Hysteria2 选择 `SELECT → HY2`；CDN 选择 `SILICON` 组中的 A/B 节点，详见[导入指南](references/client-import.md)。
+5. **验收与恢复：** 实际请求、出口和目标应用通过才算交付。按用户需要启用系统代理/TUN；保留旧配置与[恢复步骤](references/rollback.md)。节点出现延迟数值不等于视频成功。
 
-**没有 VPS：**先指导用户申请获授权服务器或选择云服务商，费用与购买由用户确认。无法取得时说明部署和真实线路交付不能继续，仅提供准备清单，不用示例节点冒充服务。
+**没有 VPS：** 先指导用户申请获授权服务器或选择云服务商，费用与购买由用户确认。无法取得时说明部署和真实线路交付不能继续，仅提供准备清单，不用示例节点冒充服务。
 
 Python 工具只需 **Python 3.10+ 标准库**。实际部署另需经校验的官方核心、Linux/systemd和OpenSSL；CDN 还需可管理域名、DNS-01证书及续期、官方 WARP 本地代理，见[CDN 工作流](references/cdn-warp.md)。默认客户端只监听回环，TUN关闭，不自动接管整机网络。
 

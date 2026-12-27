@@ -13,13 +13,13 @@ metadata:
 
 ## 选择最小路线
 
-- **新部署默认：**读 [no-domain.md](references/no-domain.md)，使用服务器数字 IP、自签名证书和 SHA-256 完整证书指纹，内部 TLS 名称自动处理。以 `render.py` 和 `client-hy2-pinned.template.json` 交付 YAML。
-- **主动选择域名直连：**公共 CA 证书与旧 `client-hy2.template.json`，见[部署说明](references/deployment.md)及[输入说明](references/inputs.md)。
-- **主动选择 CDN：**此时才要求可管理域名，读 [cdn-warp.md](references/cdn-warp.md)。当前组合为 VMess AEAD / WebSocket / TLS → WARP 本地代理；CDN保护入口，WARP改变出口，不自动退回源站直连。
-- **私密订阅/入口维护：**已跑通 CDN 后读 [private-subscription.md](references/private-subscription.md)；固定接入端物理接口、受限发布、48小时巡检和一次异常复核。不把服务器自测当客户端可达。
-- **Reality 或其他出口：**读 [optional-routes.md](references/optional-routes.md)。先验收一条完整线路，再增加所需能力。
+- **新部署默认：** 读 [no-domain.md](references/no-domain.md)，使用服务器数字 IP、自签名证书和 SHA-256 完整证书指纹，内部 TLS 名称自动处理。以 `render.py` 和 `client-hy2-pinned.template.json` 交付 YAML。
+- **主动选择域名直连：** 公共 CA 证书与旧 `client-hy2.template.json`，见[部署说明](references/deployment.md)及[输入说明](references/inputs.md)。
+- **主动选择 CDN：** 此时才要求可管理域名，读 [cdn-warp.md](references/cdn-warp.md)。当前组合为 VMess AEAD / WebSocket / TLS → WARP 本地代理；CDN保护入口，WARP改变出口，不自动退回源站直连。
+- **私密订阅/入口维护：** 已跑通 CDN 后读 [private-subscription.md](references/private-subscription.md)；固定接入端物理接口、受限发布、48小时巡检和一次异常复核。不把服务器自测当客户端可达。
+- **Reality 或其他出口：** 读 [optional-routes.md](references/optional-routes.md)。先验收一条完整线路，再增加所需能力。
 
-- **国内应用卡顿、分流或巡检升级：**读 [domestic-routing.md](references/domestic-routing.md)，检查实际路由、DNS及UDP顺序；可选 cn-direct，不自动改变已有回国路线。
+- **国内应用卡顿、分流或巡检升级：** 读 [domestic-routing.md](references/domestic-routing.md)，检查实际路由、DNS及UDP顺序；可选 cn-direct，不自动改变已有回国路线。
 
 ## 开始前与交付
 
