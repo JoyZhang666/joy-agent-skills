@@ -16,7 +16,6 @@
 <a name="文档生成"></a>
 <a name="日常管理"></a>
 <a name="youtube-转写全文稿"></a>
-<a name="全书精读工作流"></a>
 
 ## 按任务选工具
 
@@ -28,7 +27,7 @@
 | 02 | 研究公司、产品或人物 | ★ [横纵研究与商业尽调](hv-analysis-joy/README.md) | 分析报告、一页决策简报与证据清单 |
 | 03 | 推进会议中的待办 | ★ [Get 会议行动](getnote-meeting-actions/README.md) | 有原文依据的待办清单及授权执行结果 |
 | 04 | 把视频整理成文字 | [YouTube 转写全文稿](youtube-transcript/README.md) | 按原顺序整理的全文稿草稿与待核对标记 |
-| 05 | 认真读完一本书 | [全书精读工作流](full-book-deep-reading-workflow/README.md) | 逐章笔记、阅读进度与范围明确的综述 |
+| 05 | 读懂一本书，深入讨论 | ★ [全书精读工作流](full-book-deep-reading-workflow/README.md) | 逐章笔记、阅读进度、综述与讨论问题 |
 | 06 | 整理 Get 知识库 | [GetNote 知识库整理](getnote-knowledge-manager/README.md) | 分类建议与获授权归档后的核验记录 |
 | 07 | 制作手机阅读文档 | [适合手机阅读的 PDF 生成器](mobile-pdf-report/README.md) | 窄幅 PDF，使用前请先看验证限制 |
 | 08 | 整理项目文件与交接 | [项目文件管理](project-file-management/README.md) | 工作区索引、项目登记与交接记录 |
@@ -52,7 +51,7 @@
 
 ## 精选作品
 
-从三个具体任务开始，了解这些 Skill 如何把资料变成可继续使用的成果。
+从写作、研究、会议到阅读，看看这四个 Skill 能帮你做什么。
 
 <a name="微信公众号写作助手--重点推荐"></a>
 
@@ -108,6 +107,25 @@ Joy 改编版，基于 KKKKhazix 的横纵分析方法；真实研究仍需核�
 其他资料：[完整技能流程](getnote-meeting-actions/SKILL.md) · [来源与改编说明](getnote-meeting-actions/references/upstream.md)
 
 需要 Get 官方 CLI 授权；成果默认本地保存，上传 Get 需另行授权。
+
+---
+
+<a name="全书精读工作流"></a>
+
+### 04｜全书精读工作流
+
+**让 AI 逐章读完原文，陪你把一个问题聊深。**
+
+- **你提供**　一本书、一篇长文或一份报告的可读原文，说明想读到哪里、最想弄懂什么。
+- **你得到**　标明原文位置的逐章笔记、阅读进度和所读范围的综述。还可以按需整理人物特写、故事线索、概念图和讨论题。
+- **特色**　把相隔几章的细节放在一起读，找出支持和挑战你看法的证据。下次对话时，让 AI 打开保存的笔记和进度，就能接着聊。
+
+> 试着问：“父亲明明反对女儿去外地读书，为什么早在争吵前三天，他就替她买好了车票？” [看这段虚构对话](full-book-deep-reading-workflow/README.md#一张车票两种读法)
+
+**开始使用 → [先试一章](full-book-deep-reading-workflow/README.md#第一次用先试一章)**  
+[精读成果](full-book-deep-reading-workflow/README.md#读完后你手里有什么) · [工作报告示例](full-book-deep-reading-workflow/README.md#换成一篇工作报告怎么读) · [安装与使用条件](full-book-deep-reading-workflow/README.md#安装与使用条件)
+
+只读了两章，就只总结这两章。逐章核对原文与笔记、确认读完整本书后，才写全书综述。
 
 ## 第一次使用
 
